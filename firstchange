@@ -1,0 +1,663 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SUBSTITUIR "SEU-DOMINIO.pt" pelo domínio final -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.SEU-DOMINIO.pt/</loc></url>
+  <url><loc>https://www.SEU-DOMINIO.pt/servicos</loc></url>
+  <url><loc>https://www.SEU-DOMINIO.pt/precos</loc></url>
+  <url><loc>https://www.SEU-DOMINIO.pt/exemplos</loc></url>
+  <url><loc>https://www.SEU-DOMINIO.pt/brand-kit</loc></url>
+  <url><loc>https://www.SEU-DOMINIO.pt/blog</loc></url>
+  <url><loc>https://www.SEU-DOMINIO.pt/sobre</loc></url>
+  <url><loc>https://www.SEU-DOMINIO.pt/contacto</loc></url>
+</urlset>
+
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VÉRTICE — Digital Studio</title>
+  <meta name="claude:search" content="Website do estúdio digital português VÉRTICE, com robô mascote, serviços de web design, branding e gestão digital, preços, exemplos de sites, brand kit, blogue com notícias de IA e marketing e formulário de orçamento. Estética creme e verde-azeitona com botões azuis, em PT, EN e ES.">
+  <meta name="description" content="Estúdio digital em Portugal: websites, lojas online, branding e gestão digital para pequenos negócios.">
+  <meta name="theme-color" content="#F3EDE4">
+  <meta property="og:title" content="VÉRTICE — Digital Studio">
+  <meta property="og:description" content="Websites, lojas online, branding e gestão digital, personalizados ao pormenor.">
+  <meta property="og:image" content="assets/img/key-visual.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="about" data-title="meta.about" id="top">
+<div id="site-header"></div>
+<main id="main">
+<section class="page-hero"><div class="wrap custom">
+  <div><nav class="crumbs" aria-label="breadcrumb"><a href="index.html" data-i18n="nav.home">Início</a><span>/</span><span data-i18n="nav.about"></span></nav><h1 class="h1" data-i18n="about.title"></h1><p class="lead" data-i18n="about.lead"></p></div>
+  <div class="custom__img" style="aspect-ratio:1144/750"><img src="assets/img/hero.jpg" width="1144" height="750" alt="VTX, o robô da VÉRTICE"></div>
+</div></section>
+<section class="sec" style="padding-top:24px"><div class="wrap" style="max-width:860px">
+  <p class="lead" data-i18n="about.p1"></p><p class="lead" data-i18n="about.p2"></p>
+</div></section>
+<section class="sec sec--surface"><div class="wrap">
+  <div class="head"><h2 class="h2" data-i18n="about.valTitle"></h2></div>
+  <div class="grid g4">
+    <div class="card reveal"><h3 class="h3" data-i18n="about.v1t"></h3><p data-i18n="about.v1"></p></div>
+    <div class="card reveal"><h3 class="h3" data-i18n="about.v2t"></h3><p data-i18n="about.v2"></p></div>
+    <div class="card reveal"><h3 class="h3" data-i18n="about.v3t"></h3><p data-i18n="about.v3"></p></div>
+    <div class="card reveal"><h3 class="h3" data-i18n="about.v4t"></h3><p data-i18n="about.v4"></p></div>
+  </div>
+</div></section>
+<section class="sec"><div class="wrap"><div class="head"><h2 class="h2" data-i18n="home.procTitle"></h2></div><ol class="steps">
+      <li class="step reveal"><h3 class="h3" data-i18n="proc.1t"></h3><p data-i18n="proc.1"></p></li>
+      <li class="step reveal"><h3 class="h3" data-i18n="proc.2t"></h3><p data-i18n="proc.2"></p></li>
+      <li class="step reveal"><h3 class="h3" data-i18n="proc.3t"></h3><p data-i18n="proc.3"></p></li>
+      <li class="step reveal"><h3 class="h3" data-i18n="proc.4t"></h3><p data-i18n="proc.4"></p></li>
+    </ol></div></section>
+</main>
+<div id="site-footer"></div>
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/data.js"></script>
+<script src="js/posts.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
+
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/(css|js|assets)/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=86400" }]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+      ]
+    }
+  ]
+}
+
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VÉRTICE — Digital Studio</title>
+  <meta name="claude:search" content="Website do estúdio digital português VÉRTICE, com robô mascote, serviços de web design, branding e gestão digital, preços, exemplos de sites, brand kit, blogue com notícias de IA e marketing e formulário de orçamento. Estética creme e verde-azeitona com botões azuis, em PT, EN e ES.">
+  <meta name="description" content="Estúdio digital em Portugal: websites, lojas online, branding e gestão digital para pequenos negócios.">
+  <meta name="theme-color" content="#F3EDE4">
+  <meta property="og:title" content="VÉRTICE — Digital Studio">
+  <meta property="og:description" content="Websites, lojas online, branding e gestão digital, personalizados ao pormenor.">
+  <meta property="og:image" content="assets/img/key-visual.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="article" data-title="meta.blog" id="top">
+<div id="site-header"></div>
+<main id="main">
+<section class="sec" style="padding-top:48px"><div class="wrap"><article class="article" id="article"></article></div></section>
+</main>
+<div id="site-footer"></div>
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/data.js"></script>
+<script src="js/posts.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VÉRTICE — Digital Studio</title>
+  <meta name="claude:search" content="Website do estúdio digital português VÉRTICE, com robô mascote, serviços de web design, branding e gestão digital, preços, exemplos de sites, brand kit, blogue com notícias de IA e marketing e formulário de orçamento. Estética creme e verde-azeitona com botões azuis, em PT, EN e ES.">
+  <meta name="description" content="Estúdio digital em Portugal: websites, lojas online, branding e gestão digital para pequenos negócios.">
+  <meta name="theme-color" content="#F3EDE4">
+  <meta property="og:title" content="VÉRTICE — Digital Studio">
+  <meta property="og:description" content="Websites, lojas online, branding e gestão digital, personalizados ao pormenor.">
+  <meta property="og:image" content="assets/img/key-visual.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="blog" data-title="meta.blog" id="top">
+<div id="site-header"></div>
+<main id="main">
+<section class="page-hero"><div class="wrap">
+  <nav class="crumbs" aria-label="breadcrumb"><a href="index.html" data-i18n="nav.home">Início</a><span>/</span><span data-i18n="nav.blog"></span></nav>
+  <h1 class="h1" data-i18n="blog.title"></h1>
+  <p class="lead" data-i18n="blog.lead"></p>
+  
+</div></section>
+<section class="sec" style="padding-top:16px"><div class="wrap">
+  <div class="head head--row" style="margin-bottom:20px">
+    <div><h2 class="h2" style="font-size:clamp(28px,3vw,40px)" data-i18n="blog.newsTitle"></h2><span class="live"><span class="dot"></span><span data-i18n="blog.live"></span></span></div>
+    <div class="filters" id="news-filters"></div>
+  </div>
+  <div id="news" data-limit="20"></div>
+</div></section>
+<section class="sec sec--surface"><div class="wrap">
+  <div class="head"><h2 class="h2" data-i18n="blog.postsTitle"></h2></div>
+  <div class="grid g4" data-posts></div>
+</div></section>
+</main>
+<div id="site-footer"></div>
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/data.js"></script>
+<script src="js/posts.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VÉRTICE — Digital Studio</title>
+  <meta name="claude:search" content="Website do estúdio digital português VÉRTICE, com robô mascote, serviços de web design, branding e gestão digital, preços, exemplos de sites, brand kit, blogue com notícias de IA e marketing e formulário de orçamento. Estética creme e verde-azeitona com botões azuis, em PT, EN e ES.">
+  <meta name="description" content="Estúdio digital em Portugal: websites, lojas online, branding e gestão digital para pequenos negócios.">
+  <meta name="theme-color" content="#F3EDE4">
+  <meta property="og:title" content="VÉRTICE — Digital Studio">
+  <meta property="og:description" content="Websites, lojas online, branding e gestão digital, personalizados ao pormenor.">
+  <meta property="og:image" content="assets/img/key-visual.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="brand" data-title="meta.brand" id="top">
+<div id="site-header"></div>
+<main id="main">
+<section class="page-hero"><div class="wrap custom">
+  <div>
+    <nav class="crumbs" aria-label="breadcrumb"><a href="index.html" data-i18n="nav.home">Início</a><span>/</span><span data-i18n="nav.brand"></span></nav>
+    <h1 class="h1" data-i18n="brand.title"></h1>
+    <p class="lead" data-i18n="brand.lead"></p>
+    <nav class="kit-nav" aria-label="Brand kit">
+      <a href="#logo" data-i18n="brand.nav.logo"></a><a href="#cores" data-i18n="brand.nav.color"></a><a href="#tipografia" data-i18n="brand.nav.type"></a>
+      <a href="#mascote" data-i18n="brand.nav.mascot"></a><a href="#tom" data-i18n="brand.nav.voice"></a><a href="#aplicacoes" data-i18n="brand.nav.apps"></a>
+    </nav>
+  </div>
+  <div class="custom__img"><img src="assets/img/key-visual.jpg" width="1254" height="1254" alt="Key visual VÉRTICE com o robô VTX"></div>
+</div></section>
+
+<div class="wrap">
+<section class="kit-block" id="logo">
+  <div class="head"><h2 class="h2" data-i18n="brand.logoTitle"></h2><p class="lead" data-i18n="brand.logoLead"></p></div>
+  <div class="logo-tiles">
+    <div class="tile tile--surface"><div class="lockup"><svg viewBox="0 0 46 36" aria-hidden="true"><path d="M3 5h8.5l9.5 23.5L30.5 5H33L21.6 33h-2.4Z" fill="currentColor"/><path d="M38 3q.8 5 5.5 5.8Q38.8 9.6 38 14.6q-.8-5-5.5-5.8Q37.2 8 38 3Z" fill="currentColor"/></svg><span class="lockup__name">VÉRTICE</span><span class="lockup__sub">DIGITAL STUDIO</span></div><span class="tile__cap" data-i18n="brand.cap1"></span></div>
+    <div class="tile tile--olive"><div style="color:#F3EDE4"><div class="lockup" style="color:#F3EDE4;transform:scale(.8)"><svg viewBox="0 0 46 36" aria-hidden="true"><path d="M3 5h8.5l9.5 23.5L30.5 5H33L21.6 33h-2.4Z" fill="currentColor"/><path d="M38 3q.8 5 5.5 5.8Q38.8 9.6 38 14.6q-.8-5-5.5-5.8Q37.2 8 38 3Z" fill="currentColor"/></svg><span class="lockup__name">VÉRTICE</span><span class="lockup__sub">DIGITAL STUDIO</span></div></div><span class="tile__cap" data-i18n="brand.cap2"></span></div>
+    <div class="tile tile--surface" style="color:var(--olive)"><svg viewBox="0 0 46 36" style="width:120px;height:94px" aria-hidden="true"><path d="M3 5h8.5l9.5 23.5L30.5 5H33L21.6 33h-2.4Z" fill="currentColor"/><path d="M38 3q.8 5 5.5 5.8Q38.8 9.6 38 14.6q-.8-5-5.5-5.8Q37.2 8 38 3Z" fill="currentColor"/></svg><span class="tile__cap" data-i18n="brand.cap3"></span></div>
+  </div>
+  <p class="muted" style="margin-top:18px;max-width:70ch" data-i18n="brand.logoRule"></p>
+</section>
+
+<section class="kit-block" id="cores">
+  <div class="head"><h2 class="h2" data-i18n="brand.colorTitle"></h2><p class="lead" data-i18n="brand.colorLead"></p></div>
+  <div class="swatches" id="palette"></div>
+</section>
+
+<section class="kit-block" id="tipografia">
+  <div class="head"><h2 class="h2" data-i18n="brand.typeTitle"></h2><p class="lead" data-i18n="brand.typeLead"></p></div>
+  <div class="type-spec">
+    <div class="card"><span class="tag" data-i18n="brand.typeHead"></span><span class="big" style="font-family:var(--serif);font-weight:500">Aa Vértice</span><b style="color:var(--olive)">Cormorant Garamond</b><p>Medium 500 · SemiBold 600</p><p style="font-family:var(--serif);font-size:24px;color:var(--olive)">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz 0123456789</p></div>
+    <div class="card"><span class="tag" data-i18n="brand.typeBody"></span><span class="big" style="font-weight:600">Aa Vértice</span><b style="color:var(--olive)">Inter</b><p>Regular 400 · Medium 500 · SemiBold 600</p><p style="font-size:18px;color:var(--olive)">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz 0123456789</p></div>
+  </div>
+</section>
+
+<section class="kit-block" id="mascote">
+  <div class="custom">
+    <div class="custom__img" style="aspect-ratio:1144/750"><img src="assets/img/hero.jpg" width="1144" height="750" alt="VTX, o robô da VÉRTICE" loading="lazy"></div>
+    <div>
+      <h2 class="h2" data-i18n="brand.mascotTitle"></h2>
+      <p class="lead" style="margin:14px 0 24px" data-i18n="brand.mascotLead"></p>
+      <div class="rules">
+        <div class="card do"><h3 class="h3" data-i18n="brand.do"></h3><ul class="ticks" data-i18n-list="brand.doList"></ul></div>
+        <div class="card dont"><h3 class="h3" data-i18n="brand.dont"></h3><ul class="ticks" data-i18n-list="brand.dontList"></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="kit-block" id="tom">
+  <div class="head"><h2 class="h2" data-i18n="brand.voiceTitle"></h2></div>
+  <div class="grid g3">
+    <div class="card"><h3 class="h3" data-i18n="brand.v1t"></h3><p data-i18n="brand.v1"></p></div>
+    <div class="card"><h3 class="h3" data-i18n="brand.v2t"></h3><p data-i18n="brand.v2"></p></div>
+    <div class="card"><h3 class="h3" data-i18n="brand.v3t"></h3><p data-i18n="brand.v3"></p></div>
+  </div>
+</section>
+
+<section class="kit-block" id="aplicacoes">
+  <div class="head"><h2 class="h2" data-i18n="brand.appsTitle"></h2></div>
+  <div class="apps">
+    <div class="grid" style="gap:12px">
+      <div class="bcard bcard--front"><div class="lockup" style="color:#F3EDE4;transform:scale(.62)"><svg viewBox="0 0 46 36" aria-hidden="true"><path d="M3 5h8.5l9.5 23.5L30.5 5H33L21.6 33h-2.4Z" fill="currentColor"/><path d="M38 3q.8 5 5.5 5.8Q38.8 9.6 38 14.6q-.8-5-5.5-5.8Q37.2 8 38 3Z" fill="currentColor"/></svg><span class="lockup__name">VÉRTICE</span><span class="lockup__sub">DIGITAL STUDIO</span></div></div>
+      <div class="bcard bcard--back"><div><b style="font-family:var(--serif);font-size:18px">VÉRTICE · Digital Studio</b><br><span data-cfg="quoteEmail"></span><br><span data-cfg="phoneDisplay"></span></div></div>
+      <p class="small muted" data-i18n="brand.app1"></p>
+    </div>
+    <div class="grid" style="gap:12px">
+      <div class="social"><img src="assets/img/hero.jpg" alt="" loading="lazy"><div class="social__txt" data-i18n="brand.social"></div></div>
+      <p class="small muted" data-i18n="brand.app2"></p>
+    </div>
+    <div class="grid" style="gap:12px">
+      <div class="sig"><img src="assets/img/avatar.jpg" alt=""><div><b>VÉRTICE · Digital Studio</b><span data-cfg="email"></span><br><span class="muted">Create · Design · Grow</span></div></div>
+      <p class="small muted" data-i18n="brand.app3"></p>
+    </div>
+  </div>
+</section>
+
+<section class="kit-block" style="text-align:center">
+  <div class="head head--center"><h2 class="h2" data-i18n="brand.ctaTitle"></h2><p class="lead" data-i18n="brand.ctaLead"></p></div>
+  <div class="ctas" style="justify-content:center"><a href="contacto.html?plano=kit" class="btn btn--blue btn--lg arrow" data-i18n="cta.quote"></a><a href="precos.html" class="btn btn--line btn--lg" data-i18n="cta.pricing"></a></div>
+</section>
+</div>
+</main>
+<div id="site-footer"></div>
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/data.js"></script>
+<script src="js/posts.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VÉRTICE — Digital Studio</title>
+  <meta name="claude:search" content="Website do estúdio digital português VÉRTICE, com robô mascote, serviços de web design, branding e gestão digital, preços, exemplos de sites, brand kit, blogue com notícias de IA e marketing e formulário de orçamento. Estética creme e verde-azeitona com botões azuis, em PT, EN e ES.">
+  <meta name="description" content="Estúdio digital em Portugal: websites, lojas online, branding e gestão digital para pequenos negócios.">
+  <meta name="theme-color" content="#F3EDE4">
+  <meta property="og:title" content="VÉRTICE — Digital Studio">
+  <meta property="og:description" content="Websites, lojas online, branding e gestão digital, personalizados ao pormenor.">
+  <meta property="og:image" content="assets/img/key-visual.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="contact" data-title="meta.contact" id="top">
+<div id="site-header"></div>
+<main id="main">
+<section class="sec" style="padding-top:clamp(40px,6vw,80px)"><div class="wrap contact">
+  <div>
+    <nav class="crumbs" aria-label="breadcrumb"><a href="index.html" data-i18n="nav.home">Início</a><span>/</span><span data-i18n="nav.contact"></span></nav>
+    <h1 class="h1" data-i18n="contact.title"></h1>
+    <p class="lead" style="margin-top:16px" data-i18n="contact.lead"></p>
+    <div class="contact__cards">
+      <a class="contact__card" href="#" data-href-email="quote" style="border:2px solid var(--blue)"><span class="icon" style="background:var(--blue-soft);color:var(--blue)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small data-i18n="contact.quoteEmail"></small><b data-cfg="quoteEmail"></b></span></a>
+      <a class="contact__card" href="#" data-wa target="_blank" rel="noopener"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12Z"/></svg></span><span><small data-i18n="contact.phone"></small><b data-cfg="phoneDisplay"></b></span></a>
+      <div class="contact__card"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><small data-i18n="contact.where"></small><b data-i18n="contact.whereVal"></b></span></div>
+    </div>
+  </div>
+  <form class="form" id="quote-form" novalidate>
+    <div class="field"><label for="f-name" data-i18n="form.name"></label><input id="f-name" name="name" autocomplete="name" required><p class="err" id="e-name"></p></div>
+    <div class="field"><label for="f-email" data-i18n="form.email"></label><input id="f-email" name="email" type="email" autocomplete="email" required><p class="err" id="e-email"></p></div>
+    <div class="field"><label for="f-business" data-i18n="form.business"></label><input id="f-business" name="business" autocomplete="organization" required><p class="err" id="e-business"></p></div>
+    <div class="field"><label for="f-service" data-i18n="form.service"></label><select id="f-service" name="service" required><option value="" data-i18n="form.choose"></option><option value="landing" data-i18n="form.s.landing"></option><option value="site" data-i18n="form.s.site"></option><option value="shop" data-i18n="form.s.shop"></option><option value="booking" data-i18n="form.s.booking"></option><option value="brand" data-i18n="form.s.brand"></option><option value="mgmt" data-i18n="form.s.mgmt"></option><option value="social" data-i18n="form.s.social"></option><option value="unsure" data-i18n="form.s.unsure"></option></select><p class="err" id="e-service"></p></div>
+    <div class="field field--full"><label for="f-budget"><span data-i18n="form.budget"></span> <small data-i18n="form.optional"></small></label><select id="f-budget" name="budget"><option value="" data-i18n="form.choose"></option><option value="b1" data-i18n="form.b1"></option><option value="b2" data-i18n="form.b2"></option><option value="b3" data-i18n="form.b3"></option><option value="b4" data-i18n="form.b4"></option><option value="b5" data-i18n="form.b5"></option></select></div>
+    <div class="field field--full"><label for="f-msg"><span data-i18n="form.message"></span> <small data-i18n="form.optional"></small></label><textarea id="f-msg" name="message" rows="4" data-i18n-ph="form.messagePh"></textarea></div>
+    <div class="field field--full"><label class="check"><input type="checkbox" name="consent" id="f-consent"><span><span data-i18n="form.consent"></span> <a href="legal.html#privacidade" class="link" data-i18n="form.privacy"></a>.</span></label><p class="err" id="e-consent"></p></div>
+    <input type="hidden" name="plan"><input type="text" name="company_website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="field field--full"><button type="submit" class="btn btn--blue btn--lg btn--block" data-i18n="form.send"></button><p class="form__status" id="form-status" role="status" aria-live="polite"></p></div>
+  </form>
+</div></section>
+</main>
+<div id="site-footer"></div>
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/data.js"></script>
+<script src="js/posts.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VÉRTICE — Digital Studio</title>
+  <meta name="claude:search" content="Website do estúdio digital português VÉRTICE, com robô mascote, serviços de web design, branding e gestão digital, preços, exemplos de sites, brand kit, blogue com notícias de IA e marketing e formulário de orçamento. Estética creme e verde-azeitona com botões azuis, em PT, EN e ES.">
+  <meta name="description" content="Estúdio digital em Portugal: websites, lojas online, branding e gestão digital para pequenos negócios.">
+  <meta name="theme-color" content="#F3EDE4">
+  <meta property="og:title" content="VÉRTICE — Digital Studio">
+  <meta property="og:description" content="Websites, lojas online, branding e gestão digital, personalizados ao pormenor.">
+  <meta property="og:image" content="assets/img/key-visual.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="examples" data-title="meta.examples" id="top">
+<div id="site-header"></div>
+<main id="main">
+<section class="page-hero"><div class="wrap">
+  <nav class="crumbs" aria-label="breadcrumb"><a href="index.html" data-i18n="nav.home">Início</a><span>/</span><span data-i18n="nav.examples"></span></nav>
+  <h1 class="h1" data-i18n="ex.title"></h1>
+  <p class="lead" data-i18n="ex.lead"></p>
+  
+</div></section>
+<section class="sec" style="padding-top:16px"><div class="wrap">
+  <div class="filters" id="ex-filters" style="margin-bottom:28px"></div>
+  <div class="grid g3" data-examples></div>
+  <p class="small muted" style="margin-top:28px" data-i18n="ex.disclaimer"></p>
+</div></section>
+<dialog class="modal" id="ex-modal" aria-label="Exemplo"><button class="modal__close" type="button" data-close aria-label="Fechar">✕</button><div class="modal__body"></div></dialog>
+</main>
+<div id="site-footer"></div>
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/data.js"></script>
+<script src="js/posts.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VÉRTICE — Digital Studio</title>
+  <meta name="claude:search" content="Website do estúdio digital português VÉRTICE, com robô mascote, serviços de web design, branding e gestão digital, preços, exemplos de sites, brand kit, blogue com notícias de IA e marketing e formulário de orçamento. Estética creme e verde-azeitona com botões azuis, em PT, EN e ES.">
+  <meta name="description" content="Estúdio digital em Portugal: websites, lojas online, branding e gestão digital para pequenos negócios.">
+  <meta name="theme-color" content="#F3EDE4">
+  <meta property="og:title" content="VÉRTICE — Digital Studio">
+  <meta property="og:description" content="Websites, lojas online, branding e gestão digital, personalizados ao pormenor.">
+  <meta property="og:image" content="assets/img/key-visual.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="home" data-title="meta.home" id="top">
+<div id="site-header"></div>
+<main id="main">
+<section class="hero"><div class="wrap hero__grid">
+  <div class="hero__text">
+    <p class="eyebrow" data-i18n="home.eyebrow"></p>
+    <h1 class="h1" data-i18n="home.title"></h1>
+    <p class="lead" data-i18n="home.lead"></p>
+    <div class="ctas">
+      <a href="contacto.html" class="btn btn--blue btn--lg arrow" data-i18n="cta.quote"></a>
+      <a href="precos.html" class="btn btn--line btn--lg" data-i18n="cta.pricing"></a>
+    </div>
+    <ul class="trust"><li data-i18n="home.t1"></li><li data-i18n="home.t2"></li><li data-i18n="home.t3"></li></ul>
+  </div>
+  <figure class="hero__img" style="margin:0">
+    <img src="assets/img/hero.jpg" width="1144" height="750" alt="VTX, o robô da VÉRTICE, a trabalhar num portátil" fetchpriority="high">
+    <figcaption class="hero__badge"><img src="assets/img/avatar.jpg" alt=""><span class="dot"></span><span data-i18n="home.badge"></span></figcaption>
+  </figure>
+</div></section>
+
+<section class="sec sec--surface"><div class="wrap">
+  <div class="head"><p class="eyebrow" data-i18n="nav.services"></p><h2 class="h2" data-i18n="home.svcTitle"></h2><p class="lead" data-i18n="home.svcLead"></p></div>
+  <div class="grid g3" data-services="summary"></div>
+</div></section>
+
+<section class="sec"><div class="wrap custom">
+  <div class="custom__img reveal"><img src="assets/img/key-visual.jpg" width="1254" height="1254" alt="Identidade VÉRTICE com o robô VTX" loading="lazy"></div>
+  <div>
+    <p class="eyebrow">Brand Kit</p>
+    <h2 class="h2" data-i18n="home.custTitle"></h2>
+    <p class="lead" style="margin-top:16px" data-i18n="home.custLead"></p>
+    <div class="details">
+      <div><h3 class="h3" data-i18n="home.d1t"></h3><p data-i18n="home.d1"></p></div>
+      <div><h3 class="h3" data-i18n="home.d2t"></h3><p data-i18n="home.d2"></p></div>
+      <div><h3 class="h3" data-i18n="home.d3t"></h3><p data-i18n="home.d3"></p></div>
+      <div><h3 class="h3" data-i18n="home.d4t"></h3><p data-i18n="home.d4"></p></div>
+    </div>
+    <div class="ctas" style="margin-top:28px"><a href="brand-kit.html" class="btn btn--olive arrow">Brand Kit </a><a href="servicos.html" class="btn btn--line" data-i18n="cta.services"></a></div>
+  </div>
+</div></section>
+
+<section class="sec sec--surface"><div class="wrap">
+  <div class="head head--row"><div class="head" style="margin:0"><p class="eyebrow" data-i18n="nav.examples"></p><h2 class="h2" data-i18n="home.exTitle"></h2><p class="lead" data-i18n="home.exLead"></p></div>
+  <a href="exemplos.html" class="btn btn--line arrow" data-i18n="cta.examples"></a></div>
+  <div class="grid g3" data-examples="3"></div>
+</div></section>
+
+<section class="sec sec--sand"><div class="wrap">
+  <div class="head head--center"><p class="eyebrow" data-i18n="nav.pricing"></p><h2 class="h2" data-i18n="home.priceTitle"></h2><p class="lead" data-i18n="home.priceLead"></p></div>
+  <div data-pricing class="center"></div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="head"><p class="eyebrow" data-i18n="proc.label">Processo</p><h2 class="h2" data-i18n="home.procTitle"></h2></div>
+  <ol class="steps">
+      <li class="step reveal"><h3 class="h3" data-i18n="proc.1t"></h3><p data-i18n="proc.1"></p></li>
+      <li class="step reveal"><h3 class="h3" data-i18n="proc.2t"></h3><p data-i18n="proc.2"></p></li>
+      <li class="step reveal"><h3 class="h3" data-i18n="proc.3t"></h3><p data-i18n="proc.3"></p></li>
+      <li class="step reveal"><h3 class="h3" data-i18n="proc.4t"></h3><p data-i18n="proc.4"></p></li>
+    </ol>
+</div></section>
+
+<section class="sec sec--surface"><div class="wrap">
+  <div class="head head--row"><div class="head" style="margin:0"><p class="eyebrow" data-i18n="nav.blog"></p><h2 class="h2" data-i18n="home.blogTitle"></h2><p class="lead" data-i18n="home.blogLead"></p></div>
+  <a href="blog.html" class="btn btn--line arrow" data-i18n="cta.all"></a></div>
+  <div class="grid g3" data-posts="3"></div>
+</div></section>
+</main>
+<div id="site-footer"></div>
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/data.js"></script>
+<script src="js/posts.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VÉRTICE — Digital Studio</title>
+  <meta name="claude:search" content="Website do estúdio digital português VÉRTICE, com robô mascote, serviços de web design, branding e gestão digital, preços, exemplos de sites, brand kit, blogue com notícias de IA e marketing e formulário de orçamento. Estética creme e verde-azeitona com botões azuis, em PT, EN e ES.">
+  <meta name="description" content="Estúdio digital em Portugal: websites, lojas online, branding e gestão digital para pequenos negócios.">
+  <meta name="theme-color" content="#F3EDE4">
+  <meta property="og:title" content="VÉRTICE — Digital Studio">
+  <meta property="og:description" content="Websites, lojas online, branding e gestão digital, personalizados ao pormenor.">
+  <meta property="og:image" content="assets/img/key-visual.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="legal" data-title="meta.legal" id="top">
+<div id="site-header"></div>
+<main id="main">
+<section class="sec legal" style="padding-top:clamp(40px,6vw,80px)"><div class="wrap">
+  <nav class="crumbs" aria-label="breadcrumb"><a href="index.html" data-i18n="nav.home">Início</a><span>/</span><span data-i18n="legal.title"></span></nav>
+  <h1 class="h1" data-i18n="legal.title" style="margin-bottom:24px"></h1>
+  <p class="todo" data-i18n="legal.todo"></p>
+  <article id="privacidade"><h2 data-i18n="legal.pTitle"></h2><p data-i18n="legal.p1"></p><p data-i18n="legal.p2"></p><p data-i18n="legal.p3"></p><p><a class="link" data-cfg="email" href="#"></a></p></article>
+  <article id="cookies"><h2 data-i18n="legal.cTitle"></h2><p data-i18n="legal.c1"></p><p data-i18n="legal.c2"></p></article>
+</div></section>
+</main>
+<div id="site-footer"></div>
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/data.js"></script>
+<script src="js/posts.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VÉRTICE — Digital Studio</title>
+  <meta name="claude:search" content="Website do estúdio digital português VÉRTICE, com robô mascote, serviços de web design, branding e gestão digital, preços, exemplos de sites, brand kit, blogue com notícias de IA e marketing e formulário de orçamento. Estética creme e verde-azeitona com botões azuis, em PT, EN e ES.">
+  <meta name="description" content="Estúdio digital em Portugal: websites, lojas online, branding e gestão digital para pequenos negócios.">
+  <meta name="theme-color" content="#F3EDE4">
+  <meta property="og:title" content="VÉRTICE — Digital Studio">
+  <meta property="og:description" content="Websites, lojas online, branding e gestão digital, personalizados ao pormenor.">
+  <meta property="og:image" content="assets/img/key-visual.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="pricing" data-title="meta.pricing" id="top">
+<div id="site-header"></div>
+<main id="main">
+<section class="page-hero"><div class="wrap">
+  <nav class="crumbs" aria-label="breadcrumb"><a href="index.html" data-i18n="nav.home">Início</a><span>/</span><span data-i18n="nav.pricing"></span></nav>
+  <h1 class="h1" data-i18n="price.title"></h1>
+  <p class="lead" data-i18n="price.lead"></p>
+  
+</div></section>
+<section class="sec" style="padding-top:24px"><div class="wrap"><div data-pricing></div></div></section>
+<section class="sec sec--surface"><div class="wrap">
+  <div class="head"><h2 class="h2" data-i18n="price.faqTitle"></h2></div>
+  <div class="faq"><details><summary data-i18n="faq.q1"></summary><p data-i18n="faq.a1"></p></details><details><summary data-i18n="faq.q2"></summary><p data-i18n="faq.a2"></p></details><details><summary data-i18n="faq.q3"></summary><p data-i18n="faq.a3"></p></details><details><summary data-i18n="faq.q4"></summary><p data-i18n="faq.a4"></p></details><details><summary data-i18n="faq.q5"></summary><p data-i18n="faq.a5"></p></details></div>
+</div></section>
+</main>
+<div id="site-footer"></div>
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/data.js"></script>
+<script src="js/posts.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
+
+# VÉRTICE — Digital Studio · Website
+
+Site estático (HTML, CSS e JavaScript, sem dependências) com uma função serverless
+para as notícias do blogue. Pronto para a Vercel. Idiomas: PT-PT (por defeito), EN e ES.
+
+## Páginas
+| Página | Ficheiro |
+|---|---|
+| Início | `index.html` |
+| Serviços | `servicos.html` |
+| Preços | `precos.html` |
+| Exemplos de sites | `exemplos.html` |
+| Brand Kit | `brand-kit.html` |
+| Blogue (notícias + artigos) | `blog.html`, `artigo.html#slug` |
+| Sobre | `sobre.html` |
+| Contacto / orçamento | `contacto.html` |
+| Privacidade e cookies | `legal.html` |
+
+O cabeçalho, o menu completo, a faixa de contacto (com o email de orçamentos), o rodapé
+e o assistente VTX são gerados por `js/main.js` — edita-se uma vez e muda em todas as páginas.
+
+## Onde editar
+| O quê | Ficheiro |
+|---|---|
+| Emails, WhatsApp, redes sociais | `js/config.js` |
+| Todos os textos (PT/EN/ES) | `js/i18n.js` |
+| Serviços, **preços**, exemplos de sites, paleta | `js/data.js` |
+| Artigos do blogue | `js/posts.js` |
+| Fontes de notícias automáticas | `api/news.js` → `FEEDS` |
+| Cores e estilos | `css/styles.css` (topo, em `:root`) |
+| Imagens do robô | `assets/img/` |
+
+## ✅ Antes de lançar
+- [ ] `js/config.js`: email de orçamentos, email geral, WhatsApp, redes sociais → depois `placeholder: false`
+- [ ] **Preços** em `js/data.js` (são valores sugeridos). Se mudares o preço da landing page ou do website,
+      atualiza também as respostas do assistente em `js/i18n.js` (`bot.a2`)
+- [ ] Domínio em `robots.txt` e `sitemap.xml`
+- [ ] Textos legais (`legal.*` em `js/i18n.js`): nome legal, NIF, morada; validar juridicamente
+- [ ] Opcional: `formEndpoint` (Formspree, etc.) para receber os pedidos sem abrir o email do visitante
+
+## Blogue
+- **Notícias ao minuto**: `api/news.js` lê feeds RSS (Pplware, Marketeer, Meios & Publicidade, Shifter em PT;
+  The Verge, TechCrunch, Search Engine Land em EN; Xataka, Genbeta, Marketing4eCommerce em ES),
+  classifica por IA / Informática / Marketing e mostra título + link para a fonte original.
+  A Vercel guarda a resposta 30 minutos, por isso o blogue atualiza-se sozinho. Só funciona depois de publicado.
+- **Artigos VÉRTICE**: em `js/posts.js`. Para publicar um novo, copia um bloco e coloca-o no topo.
+
+## Exemplos de sites
+Marcas fictícias, identificadas como "Exemplo ilustrativo". Para trocar por projetos reais,
+edita `examples` em `js/data.js`.
+
+## Publicar na Vercel
+1. Coloca estes ficheiros num repositório GitHub (na raiz).
+2. vercel.com → Add New → Project → importar o repositório.
+3. Framework preset: **Other**, sem comando de build.
+4. Deploy e depois ligar o domínio em Settings → Domains.
+
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# SUBSTITUIR pelo domínio final
+Sitemap: https://www.SEU-DOMINIO.pt/sitemap.xml
+
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VÉRTICE — Digital Studio</title>
+  <meta name="claude:search" content="Website do estúdio digital português VÉRTICE, com robô mascote, serviços de web design, branding e gestão digital, preços, exemplos de sites, brand kit, blogue com notícias de IA e marketing e formulário de orçamento. Estética creme e verde-azeitona com botões azuis, em PT, EN e ES.">
+  <meta name="description" content="Estúdio digital em Portugal: websites, lojas online, branding e gestão digital para pequenos negócios.">
+  <meta name="theme-color" content="#F3EDE4">
+  <meta property="og:title" content="VÉRTICE — Digital Studio">
+  <meta property="og:description" content="Websites, lojas online, branding e gestão digital, personalizados ao pormenor.">
+  <meta property="og:image" content="assets/img/key-visual.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="services" data-title="meta.services" id="top">
+<div id="site-header"></div>
+<main id="main">
+<section class="page-hero"><div class="wrap">
+  <nav class="crumbs" aria-label="breadcrumb"><a href="index.html" data-i18n="nav.home">Início</a><span>/</span><span data-i18n="nav.services"></span></nav>
+  <h1 class="h1" data-i18n="svc.title"></h1>
+  <p class="lead" data-i18n="svc.lead"></p>
+  <div class="ctas" style="margin-top:26px"><a href="contacto.html" class="btn btn--blue arrow" data-i18n="cta.quote"></a><a href="precos.html" class="btn btn--line" data-i18n="cta.pricing"></a></div>
+</div></section>
+<div data-services="full"></div>
+<section class="sec sec--sand"><div class="wrap">
+  <div class="head"><h2 class="h2" data-i18n="home.procTitle"></h2></div>
+  <ol class="steps">
+      <li class="step reveal"><h3 class="h3" data-i18n="proc.1t"></h3><p data-i18n="proc.1"></p></li>
+      <li class="step reveal"><h3 class="h3" data-i18n="proc.2t"></h3><p data-i18n="proc.2"></p></li>
+      <li class="step reveal"><h3 class="h3" data-i18n="proc.3t"></h3><p data-i18n="proc.3"></p></li>
+      <li class="step reveal"><h3 class="h3" data-i18n="proc.4t"></h3><p data-i18n="proc.4"></p></li>
+    </ol>
+</div></section>
+</main>
+<div id="site-footer"></div>
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/data.js"></script>
+<script src="js/posts.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
